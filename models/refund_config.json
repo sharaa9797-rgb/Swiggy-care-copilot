@@ -1,0 +1,21 @@
+{
+  "features": [
+    "city_tier",
+    "payment_mode",
+    "weather",
+    "distance_km",
+    "basket_value_inr",
+    "promised_minutes",
+    "delivery_delay_minutes",
+    "customer_order_count",
+    "prior_refund_count",
+    "delay_ratio",
+    "is_severe_delay",
+    "is_bad_weather",
+    "high_value_order",
+    "repeat_customer",
+    "refund_history_rate"
+  ],
+  "threshold": 0.4,
+  "champion": "random_forest_randomized"
+}

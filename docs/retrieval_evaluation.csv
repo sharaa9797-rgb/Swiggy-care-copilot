@@ -1,0 +1,37 @@
+method,question,expected,in_scope,hit_at_1,hit_at_3,reject_out_of_scope
+fixed_chunk,late order,P001,True,1,1,0
+fixed_chunk,my food has not arrived,P001,True,0,0,0
+fixed_chunk,missing item from bag,P002,True,1,1,0
+fixed_chunk,wrong item delivered,P002,True,1,1,0
+fixed_chunk,money deducted order failed,P003,True,1,1,0
+fixed_chunk,upi payment pending,P003,True,1,1,0
+fixed_chunk,when will refund reach bank,P004,True,1,1,0
+fixed_chunk,check refund status,P004,True,1,1,0
+fixed_chunk,cancel my order,P005,True,1,1,0
+fixed_chunk,food quality complaint,P006,True,1,1,0
+fixed_chunk,app login error,P007,True,1,1,0
+fixed_chunk,tell me a movie review,OUT_OF_SCOPE,False,0,0,1
+semantic,late order,P001,True,1,1,0
+semantic,my food has not arrived,P001,True,0,0,0
+semantic,missing item from bag,P002,True,1,1,0
+semantic,wrong item delivered,P002,True,1,1,0
+semantic,money deducted order failed,P003,True,1,1,0
+semantic,upi payment pending,P003,True,1,1,0
+semantic,when will refund reach bank,P004,True,1,1,0
+semantic,check refund status,P004,True,1,1,0
+semantic,cancel my order,P005,True,1,1,0
+semantic,food quality complaint,P006,True,1,1,0
+semantic,app login error,P007,True,1,1,0
+semantic,tell me a movie review,OUT_OF_SCOPE,False,0,0,1
+keyword,late order,P001,True,1,1,0
+keyword,my food has not arrived,P001,True,0,1,0
+keyword,missing item from bag,P002,True,1,1,0
+keyword,wrong item delivered,P002,True,1,1,0
+keyword,money deducted order failed,P003,True,1,1,0
+keyword,upi payment pending,P003,True,1,1,0
+keyword,when will refund reach bank,P004,True,1,1,0
+keyword,check refund status,P004,True,0,1,0
+keyword,cancel my order,P005,True,0,1,0
+keyword,food quality complaint,P006,True,1,1,0
+keyword,app login error,P007,True,1,1,0
+keyword,tell me a movie review,OUT_OF_SCOPE,False,0,0,0

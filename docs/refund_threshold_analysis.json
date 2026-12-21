@@ -1,0 +1,30 @@
+[
+  {
+    "threshold": 0.2,
+    "false_positives": 2715,
+    "false_negatives": 2,
+    "estimated_cost_inr": 40965,
+    "oof_f1": 0.25663474692202465
+  },
+  {
+    "threshold": 0.3,
+    "false_positives": 2193,
+    "false_negatives": 40,
+    "estimated_cost_inr": 37695,
+    "oof_f1": 0.278513731825525
+  },
+  {
+    "threshold": 0.4,
+    "false_positives": 1412,
+    "false_negatives": 126,
+    "estimated_cost_inr": 36300,
+    "oof_f1": 0.3096947935368043
+  },
+  {
+    "threshold": 0.5,
+    "false_positives": 688,
+    "false_negatives": 240,
+    "estimated_cost_inr": 39120,
+    "oof_f1": 0.33237410071942447
+  }
+]

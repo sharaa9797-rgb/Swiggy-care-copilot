@@ -1,0 +1,10 @@
+{
+  "grid_search_best_params": {
+    "model__C": 1.0
+  },
+  "randomized_search_best_params": {
+    "model__n_estimators": 120,
+    "model__min_samples_leaf": 2,
+    "model__max_depth": 5
+  }
+}
